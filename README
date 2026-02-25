@@ -1,0 +1,19 @@
+This small scipt creates a solarized theme for Supersonic media player. It
+takes the colors from the Solarized palette, some other theme as "base", and
+then calculates Solarized colors based on the color distance.
+
+Usage example:
+./main.py ~/downloads/catpuccin.toml solarized.toml
+
+This assumes you have installed "toml" Python package (you can do it with "pip
+install toml").
+
+This repository also contains a "solarized.toml" file, which you can use as a
+theme right away without running the script. It was generated based on the cool
+Adwaita theme by Tuba2 (see
+https://github.com/dweymouth/supersonic/wiki/Custom-Themes).
+
+Disclaimer:
+The code is provided as-is, without any warranty. You can use it for free, but
+I won't be liable for any damage it may cause to your system. Use it at your
+own risk.
